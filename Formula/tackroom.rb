@@ -5,21 +5,21 @@
 class Tackroom < Formula
   desc "Sync skills, MCP servers, hooks, and roles across coding agents"
   homepage "https://github.com/yourconscience/tackroom"
-  version "3.5.0"
+  version "3.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yourconscience/tackroom/releases/download/v3.5.0/tackroom_3.5.0_darwin_amd64.tar.gz"
-      sha256 "69833fd5dd36038f55d59487f4ae74f4f6cc58e572e9896ffd4e84acceca1ad8"
+      url "https://github.com/yourconscience/tackroom/releases/download/v3.6.0/tackroom_3.6.0_darwin_amd64.tar.gz"
+      sha256 "ff49df74a9c36ede359b06a1407569f826430114e45256ba12775cce7c1954eb"
 
       define_method(:install) do
         bin.install "tackroom"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yourconscience/tackroom/releases/download/v3.5.0/tackroom_3.5.0_darwin_arm64.tar.gz"
-      sha256 "553f3bd43f6995500d5e4f3e69e466ebe5fa8fe08a01bd5820a40e820ece641b"
+      url "https://github.com/yourconscience/tackroom/releases/download/v3.6.0/tackroom_3.6.0_darwin_arm64.tar.gz"
+      sha256 "53cde5ed8f21d35679c3ceb240eb4bb90ffcba30cd2aa1c3b78fb0865498e8dd"
 
       define_method(:install) do
         bin.install "tackroom"
@@ -29,15 +29,15 @@ class Tackroom < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yourconscience/tackroom/releases/download/v3.5.0/tackroom_3.5.0_linux_amd64.tar.gz"
-      sha256 "4dc4ce410796f0f8c5a81a108f8730f65ec06fcc4d07d456f205b3095bb62cb0"
+      url "https://github.com/yourconscience/tackroom/releases/download/v3.6.0/tackroom_3.6.0_linux_amd64.tar.gz"
+      sha256 "5fce1b5dcada9be683e4e2fb645d7c9728301e109f71e4fc93ebe6e91d47282f"
       define_method(:install) do
         bin.install "tackroom"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yourconscience/tackroom/releases/download/v3.5.0/tackroom_3.5.0_linux_arm64.tar.gz"
-      sha256 "9ddb1650cc4663f7a32537e8dbf694a395335b180ef45309d40276d7ca39c16c"
+      url "https://github.com/yourconscience/tackroom/releases/download/v3.6.0/tackroom_3.6.0_linux_arm64.tar.gz"
+      sha256 "ab9e86c6d338eec6fb440ba8f5495d58b28dbf69d5ce5685fff479d8430f81d5"
       define_method(:install) do
         bin.install "tackroom"
       end
